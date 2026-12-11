@@ -26,7 +26,6 @@
 
 #include "FrameRateImplementation.h"
 
-
 #include "UtilsJsonRpc.h"
 
 //Defines
